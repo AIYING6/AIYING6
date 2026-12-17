@@ -37,13 +37,28 @@
 - **网络与 RPC**：epoll Reactor、TCP、二进制协议、连接池、超时与重试、服务端过载保护。
 - **工程验证**：CMake、Ninja、ASan / UBSan / TSan、libFuzzer、故障注入、soak test、基准测试。
 
-## 🚀 Projects
+## 🚀 项目实践
 
-`01` **[MiniKV](https://github.com/AIYING6/My_Mini-KV)** · C++20 LSM-Tree 存储引擎
-　　点查 **28,437 → 1,062,333 reads/s** · 6h soak **52.6 亿次读写 0 失败** · RocksDB 同机对比 fillseq 0.818
+### [MiniKV — C++20 LSM-Tree 存储引擎](https://github.com/AIYING6/My_Mini-KV)
 
-`02` **[My_Mini_RPC](https://github.com/AIYING6/My_Mini-RPC)** · Linux C++20 RPC 框架
-　　令牌桶重试防风暴 · GOAWAY 优雅排空 · TSan + libFuzzer + 30min 故障注入 soak
+单机 KV 存储引擎，打通 WAL → MemTable → SSTable → 分层 Compaction 的完整写路径，并在每层做可测量的优化。
+
+- **写路径**：分段 CRC WAL、Arena-backed SkipList MemTable、后台 Flush、Manifest/Version 管理、分层 Compaction。
+- **读性能**：L0 候选 + L1+ 范围查找，500 张 SSTable 下点查 **28,437 → 1,062,333 reads/s**。
+- **稳定性**：6 小时 soak —— **52.6 亿次读 / 4.26 亿次写，0 失败**，Flush/Close/Reopen 后与参考模型精确一致。
+- **与 RocksDB 同机对比**：fillseq 0.818、fillrandom 0.705、readrandom 0.439、overwrite 0.772、scan 0.292（同机吞吐比）。
+
+`C++20` · `LSM-Tree` · `MVCC` · `Bloom Filter` · `Compaction` · `Zstd`
+
+### [My_Mini_RPC — Linux C++20 RPC 框架](https://github.com/AIYING6/My_Mini-RPC)
+
+基于 epoll Reactor 的 RPC 框架，重点不在"能跑通"，而在**故障和过载下不塌**：连接中断、重试风暴、慢消费者、优雅下线。
+
+- **网络层**：`EventLoop` / `Channel` / `Poller`（epoll）、eventfd 唤醒、timerfd 定时器、`Buffer`（readv + 栈上空间）。
+- **可靠性**：幂等重试（指数退避 + ±20% 抖动）、gRPC 风格令牌桶 `RetryThrottler` 防重试风暴、服务端 admission 过载保护、GOAWAY 优雅排空。
+- **验证**：ASan / UBSan / TSan + libFuzzer + 30 分钟故障注入 soak。
+
+`C++20` · `epoll` · `Reactor` · `RPC` · `连接池` · `令牌桶` · `TSan`
 
 ## 🎓 教育背景
 
