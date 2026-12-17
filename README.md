@@ -62,14 +62,6 @@
 
 ## 📫 联系我
 
-- Email：<227223401@qq.com>
+- Email：[227223401@qq.com](mailto:227223401@qq.com)
 - 博客：[AIYING6.github.io](https://github.com/AIYING6/AIYING6.github.io)
 - 方向：C++ 基础软件 / 存储引擎 / RPC 框架
-
----
-
-<div align="center">
-
-![](https://streak-stats.demolab.com/?user=AIYING6\&theme=dark\&hide_border=true\&background=0D1117\&stroke=30363D\&ring=58A6FF\&fire=58A6FF\&currStreakLabel=58A6FF\&sideLabels=C9D1D9\&dates=C9D1D9\&currStreakNum=C9D1D9\&borderRadius=8)
-
-</div>
