@@ -10,25 +10,21 @@
 
 
 
-![C++20](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
-
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square\&logo=cmake\&logoColor=white)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=github-actions\&logoColor=white)
+[![C++20](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://en.cppreference.com)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.kernel.org)
+[![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)](https://cmake.org)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)](https://github.com/features/actions)
 
 </div>
 
 ---
 
-<h1 align="center">  
-  [  
-&#x20;   \<img src="https://readme-typing-svg.demolab.com/?lines=I'm%20a%20postgraduate%20student;who%20loves%20participating%20in%20various%20open-source%20projects.\&font=Fira%20Code\&weight=600\&size=24\&duration=3200\&pause=800\&color=58A6FF\&vCenter=true\&width=820\&height=90" alt="Intro" />  
-&#x20; ](https://github.com/AIYING6)  
-</h1>
+<div align="center">
+
+![](https://readme-typing-svg.demolab.com/?lines=I'm%20a%20postgraduate%20student;who%20loves%20participating%20in%20various%20open-source%20projects.&font=Fira%20Code&weight=600&size=24&duration=3200&pause=800&color=58A6FF&vCenter=true&width=820&height=90)
+
+</div>
 
 ## 🛠️ 技术栈
 
