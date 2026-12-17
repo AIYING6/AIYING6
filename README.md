@@ -69,3 +69,9 @@
 ---
 
 > 我关心代码背后的机制：数据写到哪一层才安全，一个请求在断连后还该不该重发，一台过载的机器如何有尊严地下线。
+
+<div align="center">
+
+![](https://streak-stats.demolab.com/?user=AIYING6&theme=dark&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=C9D1D9&currStreakNum=C9D1D9&borderRadius=8)
+
+</div>
