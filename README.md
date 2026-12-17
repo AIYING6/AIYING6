@@ -4,7 +4,7 @@
 
 **存储引擎 / RPC 框架 / C++20**
 
-一个写底层基础软件的人。相信基准数据，不相信形容词。
+流水不争先，争的是滔滔不绝。
 
 ![](https://readme-typing-svg.demolab.com/?lines=LSM-Tree%20%E5%AD%98%E5%82%A8%E5%BC%95%E6%93%8E;epoll%20Reactor%20RPC%20%E6%A1%86%E6%9E%B6;MVCC%20%C2%B7%20Bloom%20Filter%20%C2%B7%20Compaction;%E4%BB%A4%E7%89%8C%E6%A1%B6%20%C2%B7%20GOAWAY%20%C2%B7%20TSan&font=JetBrains%20Mono&color=808080&width=460&height=26&pause=1400&size=15)
 
