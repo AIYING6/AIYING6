@@ -18,7 +18,11 @@
 
 ---
 
-我是一名在读研究生，写底层基础软件。关心一个系统在**高负载和连接抖动下**的表现：连接半路挂了待处理调用怎么办、重试风暴怎么压住、慢客户端怎么不被拖垮、服务器怎么不丢已接的活。每个问题背后都有一组测试、一份基准或一次 soak 报告。
+<h1 align="center">
+  <a href="https://github.com/AIYING6">
+    <img src="https://readme-typing-svg.demolab.com/?lines=I'm%20a%20postgraduate%20student;who%20loves%20participating%20in%20various%20open-source%20projects.&font=Fira%20Code&weight=600&size=24&duration=3200&pause=800&color=58A6FF&vCenter=true&width=820&height=90" alt="Intro" />
+  </a>
+</h1>
 
 ## 🛠️ 技术栈
 
