@@ -64,4 +64,4 @@
 
 - Email：[227223401@qq.com](mailto:227223401@qq.com)
 - 博客：[AIYING6.github.io](https://github.com/AIYING6/AIYING6.github.io)
-- 方向：C++ 基础软件 / 存储引擎 / RPC 框架
+- 寻找：C++ 开发实习 / 基础架构方向
