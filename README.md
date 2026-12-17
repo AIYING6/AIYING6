@@ -14,8 +14,6 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)](https://github.com/features/actions)
 
-![](https://komarev.com/ghpvc/?username=AIYING6&color=58A6FF&style=flat-square&label=Profile+Views)
-
 </div>
 
 ---
