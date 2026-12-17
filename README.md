@@ -1,0 +1,55 @@
+# 👋 你好，我是 ING
+
+> C++20 基础软件 · 存储引擎 / RPC 框架 · Linux 系统编程
+
+![typing](https://readme-typing-svg.demolab.com/?lines=C%2B%2B20%20%E5%9F%BA%E7%A1%80%E8%BD%AF%E4%BB%B6;LSM-Tree%20%E5%AD%98%E5%82%A8%E5%BC%95%E6%93%8E;epoll%20Reactor%20RPC%20%E6%A1%86%E6%9E%B6&font=Fira%20Code&color=36BCF7&width=420&height=28&pause=1200&size=18)
+
+我是一名在读研究生，写底层基础软件。关心一个系统在**高负载和连接抖动下**的表现：连接半路挂了待处理调用怎么办、重试风暴怎么压住、慢客户端怎么不被拖垮、服务器怎么不丢已接的活。每个问题背后都有一组测试、一份基准或一次 soak 报告。
+
+## 🛠️ 技术栈
+
+![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+
+- **C++20**：RAII、移动语义、智能指针、模板、协程（`Task<T>`）、并发编程。
+- **存储引擎**：LSM-Tree、WAL、MemTable、SSTable、Compaction、MVCC、Bloom Filter、BlockCache。
+- **网络与 RPC**：epoll Reactor、TCP、二进制协议、连接池、超时与重试、服务端过载保护。
+- **工程验证**：CMake、Ninja、ASan / UBSan / TSan、libFuzzer、故障注入、soak test、基准测试。
+
+## 🚀 项目实践
+
+### [MiniKV — C++20 LSM-Tree 存储引擎](https://github.com/AIYING6/My_Mini-KV)
+
+单机 KV 存储引擎，打通 WAL → MemTable → SSTable → 分层 Compaction 的完整写路径，并在每层做可测量的优化。
+
+- **写路径**：分段 CRC WAL、Arena-backed SkipList MemTable、后台 Flush、Manifest/Version 管理、分层 Compaction。
+- **读性能**：L0 候选 + L1+ 范围查找，500 张 SSTable 下点查 **28,437 → 1,062,333 reads/s**。
+- **稳定性**：6 小时 soak —— **52.6 亿次读 / 4.26 亿次写，0 失败**，Flush/Close/Reopen 后与参考模型精确一致。
+- **与 RocksDB 同机对比**：fillseq 0.818、fillrandom 0.705、readrandom 0.439、overwrite 0.772、scan 0.292（同机吞吐比）。
+
+`C++20` · `LSM-Tree` · `MVCC` · `Bloom Filter` · `Compaction` · `Zstd`
+
+### [My_Mini_RPC — Linux C++20 RPC 框架](https://github.com/AIYING6/My_Mini-RPC)
+
+基于 epoll Reactor 的 RPC 框架，重点不在"能跑通"，而在**故障和过载下不塌**：连接中断、重试风暴、慢消费者、优雅下线。
+
+- **网络层**：`EventLoop` / `Channel` / `Poller`（epoll）、eventfd 唤醒、timerfd 定时器、`Buffer`（readv + 栈上空间）。
+- **可靠性**：幂等重试（指数退避 + ±20% 抖动）、gRPC 风格令牌桶 `RetryThrottler` 防重试风暴、服务端 admission 过载保护、GOAWAY 优雅排空。
+- **验证**：ASan / UBSan / TSan + libFuzzer + 30 分钟故障注入 soak。
+
+`C++20` · `epoll` · `Reactor` · `RPC` · `连接池` · `令牌桶` · `TSan`
+
+## 🎓 教育背景
+
+- 硕士在读 · 计算机科学与技术
+
+## 📫 联系我
+
+- Email：`你的邮箱`
+- 博客：`你的博客地址`
+- 方向：C++ 基础软件 / 存储引擎 / RPC 框架
+
+---
+
+> 我关心代码背后的机制：数据写到哪一层才安全，一个请求在断连后还该不该重发，一台过载的机器如何有尊严地下线。
