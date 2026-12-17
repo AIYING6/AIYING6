@@ -64,4 +64,4 @@
 
 - Email：[227223401@qq.com](mailto:227223401@qq.com)
 - 博客：[AIYING6.github.io](https://github.com/AIYING6/AIYING6.github.io)
-- 寻找：C++ 后端开发实习（存储 / 网络基础设施方向）
+- 方向：C++ 后端 / 基础架构实习
