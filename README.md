@@ -2,11 +2,11 @@
 
 # ING
 
-**存储引擎 / RPC 框架 / C++20**
+**LLM 推理网关 / 存储引擎 / RPC 框架 · C++20**
 
 流水不争先，争的是滔滔不绝。
 
-![](https://readme-typing-svg.demolab.com/?lines=LSM-Tree%20%E5%AD%98%E5%82%A8%E5%BC%95%E6%93%8E;epoll%20Reactor%20RPC%20%E6%A1%86%E6%9E%B6;MVCC%20%C2%B7%20Bloom%20Filter%20%C2%B7%20Compaction;%E4%BB%A4%E7%89%8C%E6%A1%B6%20%C2%B7%20GOAWAY%20%C2%B7%20TSan\&font=JetBrains%20Mono\&color=808080\&width=460\&height=26\&pause=1400\&size=15)
+![](https://readme-typing-svg.demolab.com/?lines=LLM%20%E6%8E%A8%E7%90%86%E7%BD%91%E5%85%B3%20InferGate;LSM-Tree%20%E5%AD%98%E5%82%A8%E5%BC%95%E6%93%8E%20MiniKV;epoll%20Reactor%20RPC%20%E6%A1%86%E6%9E%B6;%E4%BB%A4%E7%89%8C%E6%A1%B6%20%C2%B7%20GOAWAY%20%C2%B7%20TSan\&font=JetBrains%20Mono\&color=808080\&width=460\&height=26\&pause=1400\&size=15)
 
 
 
@@ -34,6 +34,17 @@
 - **工程验证**：CMake、Ninja、ASan / UBSan / TSan、libFuzzer、故障注入、soak test、基准测试。
 
 ## 🚀 项目实践
+
+### [InferGate — C++20 LLM 推理网关](https://github.com/AIYING6/InferGate)
+
+OpenAI 兼容的 LLM 推理网关，基于同仓库自研的 **NebulaRPC** 运行时。核心不是反向代理，而是**把每个请求路由到已持有其最多 KV 前缀的后端**，并在后端故障、客户端取消时保持正确。
+
+- **前缀缓存感知调度**：提示渲染为 64 字节块链（FNV-1a），按连续前缀亲和度打分；真实 llama.cpp 双后端下，冷→热网关 TTFT **757 → 175 ms**。
+- **瓶颈消除实测**：后端 HTTP 通道 1 → 4，吞吐 **9.93 → 39.77 req/s**（p99 1644 → 405 ms）；Redis 移出 Reactor 线程，**47.65 → 192.25 req/s**、连接 100 → 4。
+- **可靠性**：Redis 跨实例幂等（租约/重放缓存双 TTL）+ 分布式限流、SSE 流式转发、SIGTERM 优雅排空、慢客户端背压与取消传播。
+- **验证**：NebulaRPC 30 分钟故障注入 soak —— **1600 万次调用、80,926 次连接击杀、0 失败**；CI 覆盖 ASan/UBSan/TSan、libFuzzer、clang-tidy。
+
+`C++20` · `epoll Reactor` · `LLM Inference` · `前缀缓存` · `Redis` · `SSE`
 
 ### [MiniKV — C++20 LSM-Tree 存储引擎](https://github.com/AIYING6/My_Mini-KV)
 
