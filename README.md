@@ -75,4 +75,4 @@ OpenAI 兼容的 LLM 推理网关，基于同仓库自研的 **NebulaRPC** 运�
 
 - Email：[227223401@qq.com](mailto:227223401@qq.com)
 - 博客：[AIYING6.github.io](https://github.com/AIYING6/AIYING6.github.io)
-- 方向：C++ 后端 / 基础架构实习
+- 方向：C++ 后端 / 基础架构
