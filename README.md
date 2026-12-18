@@ -22,7 +22,7 @@
 
 <div align="center">
 
-![](https://readme-typing-svg.demolab.com/?lines=I'm%20a%20postgraduate%20student;who%20loves%20participating%20in%20various%20open-source%20projects.&font=Fira%20Code&weight=600&size=24&duration=3200&pause=800&color=58A6FF&vCenter=true&width=820&height=90)
+![](https://readme-typing-svg.demolab.com/?lines=Flowing%20water%20never%20races%20to%20be%20first%20%E2%80%94;it%20races%20to%20flow%20on%2C%20endless%20and%20unbroken.&font=Fira%20Code&weight=600&size=24&duration=3200&pause=800&color=58A6FF&vCenter=true&width=820&height=90)
 
 </div>
 
